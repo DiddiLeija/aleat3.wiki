@@ -1,6 +1,6 @@
 # The aleatoryous project
 
-Aleatoryous is the real project name of "aleat3". It also includes another 2 projects: [aleat1](http://github.com/diddileija/aleat1) and [aleat2](http://github.com/diddileija/aleat2).
+[The Aleatoryous Project](http://github.com/diddileija/projects/1) is the real project name of "aleat3". It also includes another 2 projects: [aleat1](http://github.com/diddileija/aleat1) and [aleat2](http://github.com/diddileija/aleat2).
 
 ## What Aleatoryous projects can do
 
