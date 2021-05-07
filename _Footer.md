@@ -1,1 +1,1 @@
-Wiki for **_aleat3_** by @DiddiLeija
+Wiki for [aleat3](http://github.com/diddileija/aleat3) by [@DiddiLeija](http://github.com/diddileija)
