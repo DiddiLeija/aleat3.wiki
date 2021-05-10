@@ -1,6 +1,6 @@
-# The aleatoryous project
-
 _(Do not confuse with the Python object_ [`Aleatoryous()`](http://github.com/diddileija/aleat3/wiki/aleatoryous-(python-object))_)_
+
+# The aleatoryous project
 
 [The Aleatoryous Project](http://github.com/users/diddileija/projects/1) is the real project name of "aleat3". It also includes another 2 projects: [aleat1](http://github.com/diddileija/aleat1) and [aleat2](http://github.com/diddileija/aleat2).
 
