@@ -7,7 +7,7 @@
 ### **_class_ Aleatoryous(self, mode="random", extras=None)**
 
 Generates an aleatory object. Its methods will return aleatory results, following the syntax defined on `mode`. This parameter could be:
-- `"aleatory.coin"`: Coin syntax, returns 1 or 0.
+- `"aleatory.coin"`: Coin syntax, returns "Head" or "Tails" (Python strings).
 - `"aleatory.dice"`: Dice results, from 1 to 6.
 - `"aleatory.roulette"`: Roulette syntax. Selects from a custom sequence defined in `extras`.
 - `"random"`: Default option. Replaced on the `__init__` by one of the other options.
