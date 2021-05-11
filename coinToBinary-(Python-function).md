@@ -11,8 +11,10 @@ Roughly, it is equivalent to:
 def coinToBinary(output):
     if output == "Head":
         return 1
-    else:
+    elif output == "Tails":
        return 0
+    else:
+        return None
 ```
 
 Use it when you don't want the string returned by `aleatory.coin`.
