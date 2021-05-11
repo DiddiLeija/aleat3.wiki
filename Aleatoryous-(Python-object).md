@@ -47,6 +47,6 @@ In the case of `first_given()`, you must enter the `times` you want to append to
 
 Returns the assigned mode (for example: if you are using the dice syntax, `"aleatory.dice"`).
 
-### **_Aleatoryous_.changemode(_mode, extras_)**
+### **_Aleatoryous_.changemode(_mode, extras=None_)**
 
 This method calls the object `__init__` once again, commonly to change the syntax mode or modify the sequence to loop (in the case of the roulette mode).
